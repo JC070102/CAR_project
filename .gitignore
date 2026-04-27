@@ -27,6 +27,16 @@ desktop.ini
 # Project-specific: per-game data is too large to track (regenerable from OE via filter_per_game.py)
 per_game/
 
+# Polymarket fetcher cache (regenerable, can be large)
+pm_cache/
+pm_cache_test/
+
+# Polymarket fetcher outputs that can be re-derived from cache (keep markdowns, drop CSVs if huge)
+# closing_odds_polymarket.csv  -- KEEP, the joinable dataset
+# coverage_report_polymarket.md -- KEEP, the report
+# pm_brier_summary.md           -- KEEP, the report
+# pm_brier_per_row.csv          -- KEEP, the per-row analysis
+
 # All backup files (audit-trail kept locally only)
 *.bak.csv
 *.gp12.bak.csv

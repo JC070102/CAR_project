@@ -147,12 +147,18 @@ def compute_brier(log_path=LOG_FILE, verbose=True):
 
     # ── binary Brier ──────────────────────────────────────────────────────────
     b_mean  = s['binary_brier'].mean()
-    b_skill = 1.0 - b_mean / 0.25
+    base_rate = float(s['binary_outcome'].mean())
+    uncertainty = base_rate * (1 - base_rate)
+    bss_naive    = 1.0 - b_mean / 0.25
+    bss_uncert   = 1.0 - b_mean / uncertainty if uncertainty > 0 else float('nan')
 
     if verbose:
         print(f"\n--- Binary Brier (primary) ---")
-        print(f"  Score  : {b_mean:.4f}  (naive 50/50 baseline = 0.25)")
-        print(f"  Skill  : {b_skill:+.3f}  ({'better' if b_skill > 0 else 'worse'} than random)")
+        print(f"  Score  : {b_mean:.4f}  (naive 50/50 baseline = 0.25, uncertainty floor = {uncertainty:.4f})")
+        print(f"  BSS vs naive 0.25     : {bss_naive:+.4f}")
+        print(f"  BSS vs uncertainty    : {bss_uncert:+.4f}  (positive = better than always picking base-rate side)")
+        if abs(b_mean - uncertainty) < 0.005:
+            print(f"  NOTE: Brier ~= uncertainty — model at theoretical floor; no calibration headroom.")
 
         if s['bo_length'].nunique() > 1:
             print("\n  By Bo length:")

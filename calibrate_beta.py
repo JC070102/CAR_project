@@ -239,24 +239,57 @@ def main():
                    metric=args.metric, current_beta=args.current_beta,
                    include_bootstrap=not args.no_bootstrap, label=f'Bo{bo}')
 
-    # Holdout sanity check
-    if args.holdout_frac > 0 and len(df) >= 50:
-        print(f"\n=== Holdout sanity check ({int((1-args.holdout_frac)*100)}/{int(args.holdout_frac*100)} split) ===")
-        rng = np.random.default_rng(42)
-        idx = rng.permutation(len(df))
-        cut = int(len(df) * (1 - args.holdout_frac))
-        train_idx, test_idx = idx[:cut], idx[cut:]
+    # Holdout sanity check — WALK-FORWARD (train on earlier dates, test on later)
+    # Walk-forward avoids the time-leakage that random splits implicitly allow.
+    # No future data leaks into the training set.
+    if args.holdout_frac > 0 and len(df) >= 50 and 'series_date' in df.columns:
+        print(f"\n=== Walk-forward holdout ({int((1-args.holdout_frac)*100)}/{int(args.holdout_frac*100)} split by date) ===")
+        df_sorted = df.sort_values('series_date').reset_index(drop=True)
+        deltas_s   = df_sorted['delta'].values
+        outcomes_s = df_sorted['outcome'].values
+        cut = int(len(df_sorted) * (1 - args.holdout_frac))
+        train_idx = np.arange(cut)
+        test_idx  = np.arange(cut, len(df_sorted))
 
-        b_train, _ = fit_beta(deltas[train_idx], outcomes[train_idx], metric=args.metric)
-        brier_test  = _brier_at_beta(b_train, deltas[test_idx], outcomes[test_idx])
-        brier_naive = _brier_at_beta(args.current_beta, deltas[test_idx], outcomes[test_idx])
-        print(f"  Trained beta on {len(train_idx)} rows: beta={b_train:.3f}")
-        print(f"  Holdout ({len(test_idx)} rows) Brier @ trained beta : {brier_test:.4f}")
-        print(f"  Holdout ({len(test_idx)} rows) Brier @ beta=0.5     : {brier_naive:.4f}")
+        train_dates = df_sorted['series_date'].iloc[train_idx]
+        test_dates  = df_sorted['series_date'].iloc[test_idx]
+        print(f"  Train: {len(train_idx)} rows, dates {train_dates.min()} -> {train_dates.max()}")
+        print(f"  Test:  {len(test_idx)} rows, dates {test_dates.min()} -> {test_dates.max()}")
+
+        # Sanity assertion: max train date < min test date (true walk-forward)
+        if train_dates.max() >= test_dates.min():
+            print(f"  WARNING: train/test dates overlap (boundary date appears in both)")
+
+        b_train, _ = fit_beta(deltas_s[train_idx], outcomes_s[train_idx], metric=args.metric)
+        brier_test  = _brier_at_beta(b_train, deltas_s[test_idx], outcomes_s[test_idx])
+        brier_naive = _brier_at_beta(args.current_beta, deltas_s[test_idx], outcomes_s[test_idx])
+        print(f"  Trained beta on training set: beta={b_train:.3f}")
+        print(f"  Holdout Brier @ trained beta : {brier_test:.4f}")
+        print(f"  Holdout Brier @ beta={args.current_beta:.2f}      : {brier_naive:.4f}")
         print(f"    Improvement on holdout: {brier_naive - brier_test:+.4f}")
+    elif args.holdout_frac > 0 and 'series_date' not in df.columns:
+        print(f"\n  (Skipping holdout: validation_results.csv missing 'series_date' column for walk-forward)")
 
     # Calibration table at fitted global beta
     print_calibration_table(deltas, outcomes, beta_overall, label='ALL data')
+
+    # Brier Skill Score reporting (formal BSS framing)
+    print(f"\n=== Brier Skill Score (BSS) summary ===")
+    base_rate = float(np.mean(outcomes))
+    uncertainty = base_rate * (1 - base_rate)
+    print(f"  Base rate (team1 win rate):  {base_rate:.3f}")
+    print(f"  Uncertainty (theoretical floor of any model): {uncertainty:.4f}")
+
+    brier_global    = _brier_at_beta(beta_overall, deltas, outcomes)
+    brier_uncalib   = _brier_at_beta(0.5, deltas, outcomes)
+    bss_vs_naive   = 1.0 - brier_global / 0.25
+    bss_vs_uncert  = 1.0 - brier_global / uncertainty if uncertainty > 0 else float('nan')
+    bss_vs_uncalib = 1.0 - brier_global / brier_uncalib if brier_uncalib > 0 else float('nan')
+    print(f"  BSS vs naive 0.25 (always 50/50): {bss_vs_naive:+.4f}")
+    print(f"  BSS vs uncertainty term:          {bss_vs_uncert:+.4f}   (positive = better than always picking the base-rate side)")
+    print(f"  BSS vs uncalibrated (beta=0.5):   {bss_vs_uncalib:+.4f}")
+    if abs(brier_global - uncertainty) < 0.005:
+        print(f"  NOTE: Brier ~= uncertainty term. Model is at theoretical floor; no further calibration headroom.")
 
 
 if __name__ == '__main__':

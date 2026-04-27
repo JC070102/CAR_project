@@ -56,8 +56,11 @@ LOG_COLS = [
     'payout',                  # gross return on winning bet (dollars)
     'profit',                  # payout - stake (dollars)
     'profit_units',            # profit / unit_value
-    'clv_cents',               # close_price - bet_price for the side we bet
-    'clv_pct',                 # clv_cents / bet_price (relative)
+    'clv_cents',               # raw: close_cents - bet_cents for side bet (vig-included)
+    'clv_pct',                 # raw: clv_cents / bet_cents (relative)
+    'clv_no_vig_pp',           # de-vigged: (no_vig_close_p - no_vig_bet_p) for side bet, in percentage points
+                               # This is the operationally correct CLV (proper edge measurement).
+                               # Lead reports with this value; raw clv_cents kept for transparency.
 ]
 
 
@@ -188,7 +191,7 @@ def cmd_log(args):
         'close_iso':           '', 'close_t1_cents': '', 'close_t2_cents': '',
         'actual_winner':       '', 'series_score': '',
         'payout':              '', 'profit': '', 'profit_units': '',
-        'clv_cents':           '', 'clv_pct': '',
+        'clv_cents':           '', 'clv_pct': '', 'clv_no_vig_pp': '',
     }
     df = pd.concat([df, pd.DataFrame([new_row])], ignore_index=True)
     save_log(df)
@@ -224,11 +227,23 @@ def cmd_close(args):
 
     row = df[mask].iloc[0]
     bet_cents = int(row['bet_t1_cents']) if row['side_bet'] == 'team1' else int(row['bet_t2_cents'])
+    bet_other_cents = int(row['bet_t2_cents']) if row['side_bet'] == 'team1' else int(row['bet_t1_cents'])
     close_cents = args.close_t1 if row['side_bet'] == 'team1' else args.close_t2
-    clv = close_cents - bet_cents
+    close_other_cents = args.close_t2 if row['side_bet'] == 'team1' else args.close_t1
+
+    # Raw CLV (cents difference, vig included)
+    clv_raw = close_cents - bet_cents
+
+    # De-vigged CLV (proportional de-vig — proper edge measurement)
+    bet_no_vig    = bet_cents   / (bet_cents + bet_other_cents)     if (bet_cents + bet_other_cents) > 0 else 0.5
+    close_no_vig  = close_cents / (close_cents + close_other_cents) if (close_cents + close_other_cents) > 0 else 0.5
+    clv_no_vig_pp = (close_no_vig - bet_no_vig) * 100   # in percentage points
+
     print(f"\nBet #{args.bet_id}: closing prices logged ({args.close_t1}c / {args.close_t2}c)")
-    print(f"  Bet side close: {close_cents}c  vs  bet price: {bet_cents}c  "
-          f"=> CLV {clv:+d}c ({'good' if clv > 0 else 'bad' if clv < 0 else 'neutral'})")
+    print(f"  Bet side close: {close_cents}c  vs  bet price: {bet_cents}c")
+    print(f"  Raw CLV:       {clv_raw:+d}c (vig-included)")
+    print(f"  De-vigged CLV: {clv_no_vig_pp:+.2f}pp ({'good' if clv_no_vig_pp > 0 else 'bad' if clv_no_vig_pp < 0 else 'neutral'})")
+    print(f"  (de-vigged is the operationally correct edge metric)")
     print(f"  Awaiting result.")
 
 
@@ -266,21 +281,33 @@ def cmd_result(args):
     profit_units = round(profit / unit_value, 4)
 
     # CLV — uses recorded close prices if available
-    clv_cents = ''
-    clv_pct   = ''
+    # Two metrics tracked:
+    #   clv_cents:     raw cents difference (vig-included) — kept for transparency
+    #   clv_no_vig_pp: de-vigged percentage points         — operationally correct edge
+    clv_cents     = ''
+    clv_pct       = ''
+    clv_no_vig_pp = ''
     if row['close_t1_cents'] and row['close_t2_cents']:
-        bet_cents = int(row['bet_t1_cents']) if bet_team == 'team1' else int(row['bet_t2_cents'])
-        close_cents = int(row['close_t1_cents']) if bet_team == 'team1' else int(row['close_t2_cents'])
+        bet_cents       = int(row['bet_t1_cents']) if bet_team == 'team1' else int(row['bet_t2_cents'])
+        bet_other_cents = int(row['bet_t2_cents']) if bet_team == 'team1' else int(row['bet_t1_cents'])
+        close_cents       = int(row['close_t1_cents']) if bet_team == 'team1' else int(row['close_t2_cents'])
+        close_other_cents = int(row['close_t2_cents']) if bet_team == 'team1' else int(row['close_t1_cents'])
         clv_cents = close_cents - bet_cents
-        clv_pct = round(clv_cents / bet_cents, 4) if bet_cents > 0 else 0.0
+        clv_pct   = round(clv_cents / bet_cents, 4) if bet_cents > 0 else 0.0
 
-    df.loc[mask, 'actual_winner'] = winner_norm
-    df.loc[mask, 'series_score']  = args.score or ''
-    df.loc[mask, 'payout']        = str(payout)
-    df.loc[mask, 'profit']        = str(profit)
-    df.loc[mask, 'profit_units']  = str(profit_units)
-    df.loc[mask, 'clv_cents']     = str(clv_cents)
-    df.loc[mask, 'clv_pct']       = str(clv_pct)
+        # De-vigged CLV: proportional de-vig on each side, then percentage-point delta
+        bet_no_vig    = bet_cents   / (bet_cents + bet_other_cents)     if (bet_cents + bet_other_cents) > 0 else 0.5
+        close_no_vig  = close_cents / (close_cents + close_other_cents) if (close_cents + close_other_cents) > 0 else 0.5
+        clv_no_vig_pp = round((close_no_vig - bet_no_vig) * 100, 3)
+
+    df.loc[mask, 'actual_winner']  = winner_norm
+    df.loc[mask, 'series_score']   = args.score or ''
+    df.loc[mask, 'payout']         = str(payout)
+    df.loc[mask, 'profit']         = str(profit)
+    df.loc[mask, 'profit_units']   = str(profit_units)
+    df.loc[mask, 'clv_cents']      = str(clv_cents)
+    df.loc[mask, 'clv_pct']        = str(clv_pct)
+    df.loc[mask, 'clv_no_vig_pp']  = str(clv_no_vig_pp)
     save_log(df)
 
     print(f"\nBet #{args.bet_id} resolved:")
@@ -289,7 +316,7 @@ def cmd_result(args):
     print(f"  {'WIN' if bet_won else 'LOSS'}: stake {stake_units:.2f}u (${stake}) -> "
           f"profit {'+' if profit >= 0 else ''}{profit_units:.2f}u (${profit:+.2f})")
     if clv_cents != '':
-        print(f"  CLV: {clv_cents:+d}c ({float(clv_pct):+.1%})")
+        print(f"  De-vigged CLV: {clv_no_vig_pp:+.2f}pp  (raw: {clv_cents:+d}c / {float(clv_pct):+.1%})")
 
 
 def cmd_report(args):
@@ -336,24 +363,57 @@ def cmd_report(args):
     print(f"  ROI:          {roi:+.1%}")
     print(f"  Win rate:     {n_wins}/{len(resolved)} = {win_rate:.1%}")
 
-    # CLV
+    # CLV — lead with de-vigged (operationally correct), raw kept for transparency
     has_clv = resolved.dropna(subset=['clv_cents']).copy()
+    if 'clv_no_vig_pp' in has_clv.columns:
+        has_clv['clv_no_vig_pp'] = pd.to_numeric(has_clv['clv_no_vig_pp'], errors='coerce')
     if len(has_clv) > 0:
         print(f"\n--- CLV ({len(has_clv)} bets with closing prices) ---")
+
+        # De-vigged (the headline metric)
+        if 'clv_no_vig_pp' in has_clv.columns and has_clv['clv_no_vig_pp'].notna().any():
+            nv = has_clv.dropna(subset=['clv_no_vig_pp'])
+            mean_nv = nv['clv_no_vig_pp'].mean()
+            median_nv = nv['clv_no_vig_pp'].median()
+            pos_nv = (nv['clv_no_vig_pp'] > 0).sum()
+            if len(nv) >= 5:
+                sem_nv = nv['clv_no_vig_pp'].std() / (len(nv) ** 0.5)
+                print(f"  De-vigged CLV (primary):  {mean_nv:+.2f}pp   "
+                      f"(SE {sem_nv:.2f}pp, 95% CI {mean_nv - 1.96*sem_nv:+.2f} to {mean_nv + 1.96*sem_nv:+.2f}pp)")
+            else:
+                print(f"  De-vigged CLV (primary):  {mean_nv:+.2f}pp")
+            print(f"  Median:                   {median_nv:+.2f}pp")
+            print(f"  Positive:                 {pos_nv}/{len(nv)} = {pos_nv/len(nv):.1%}")
+
+        # Raw (kept for transparency — can confirm de-vig math by hand)
         mean_clv = has_clv['clv_cents'].mean()
-        median_clv = has_clv['clv_cents'].median()
         positive_clv = (has_clv['clv_cents'] > 0).sum()
-        # Per-bet std for stat-significance check
-        if len(has_clv) >= 5:
-            sem = has_clv['clv_cents'].std() / (len(has_clv) ** 0.5)
-            print(f"  Mean CLV:    {mean_clv:+.2f}c   (SE {sem:.2f}c, "
-                  f"95% CI {mean_clv - 1.96*sem:+.1f}c to {mean_clv + 1.96*sem:+.1f}c)")
-        else:
-            print(f"  Mean CLV:    {mean_clv:+.2f}c")
-        print(f"  Median CLV:  {median_clv:+.2f}c")
-        print(f"  Positive:    {positive_clv}/{len(has_clv)} = {positive_clv/len(has_clv):.1%}")
+        print(f"  Raw cents (transparency): mean {mean_clv:+.2f}c, "
+              f"positive {positive_clv}/{len(has_clv)} = {positive_clv/len(has_clv):.1%}")
     else:
         print(f"\n--- CLV ---  (no closing prices recorded yet)")
+
+    # Diagnostic rubric (only meaningful with sufficient sample)
+    if len(resolved) >= 50 and len(has_clv) >= 30:
+        print(f"\n--- Diagnostic rubric ---")
+        # Use overall_brier proxy: compare avg CLV sign to ROI sign
+        nv_mean = has_clv['clv_no_vig_pp'].mean() if 'clv_no_vig_pp' in has_clv.columns else 0
+        # Strong Brier proxy: pick rate above 60% suggests good prediction; ROI sign tracks profitability
+        pick_rate = win_rate
+        if pick_rate >= 0.60 and nv_mean > 1.0 and roi > 0.05:
+            verdict = "STRONG: real market-beating edge — validate persistence with more bets"
+        elif pick_rate >= 0.60 and abs(nv_mean) < 0.5:
+            verdict = "BET-SELECTION ISSUE: model accurate but not finding mispriced lines"
+        elif pick_rate >= 0.60 and nv_mean < -1.0:
+            verdict = "DE-VIG OR LEAKAGE PROBLEM: strong picks but negative CLV — check methodology"
+        elif pick_rate < 0.55:
+            verdict = "PICK ACCURACY LOW: model may be miscalibrated for actual betting markets"
+        else:
+            verdict = "NEUTRAL: insufficient signal to characterize"
+        print(f"  {verdict}")
+        print(f"  (rule of thumb: pick_rate {pick_rate:.0%}, mean CLV {nv_mean:+.2f}pp, ROI {roi:+.1%})")
+    elif len(resolved) >= 5:
+        print(f"\n  (Diagnostic rubric activates after 50+ bets with 30+ closes)")
 
     # Per-league
     if resolved['league'].astype(str).str.strip().nunique() > 1:
