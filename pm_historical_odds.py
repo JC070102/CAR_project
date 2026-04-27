@@ -89,7 +89,9 @@ LEGACY_LEAGUE_PREFIXES = ('LEC', 'LCS', 'LCK', 'LPL', 'CBLOL', 'LCO', 'LJL',
 PAGE_LIMIT = 500
 DEFAULT_TIMEOUT = 30
 DEFAULT_SLEEP = 0.4      # seconds between API requests
-CLOSE_LOOKBACK_MIN = 30  # closing line snapshot = endDate minus this many minutes
+CLOSE_LOOKBACK_MIN = 240  # closing line snapshot = endDate minus this many minutes
+                          # (4 hr default lands at ~match start for typical LoL markets;
+                          #  Polymarket endDate is often hours AFTER actual match end)
 DATE_TOL_DAYS = 2        # match a PM event to a series within +/- this many days
 
 PROJECT = _HERE
@@ -703,9 +705,19 @@ def _price_at(token_id, target_unix, fidelity=60, window_hours=12):
     history = p.get('history') or []
     if not history:
         return None
-    # closest to target
-    closest = min(history, key=lambda x: abs(int(x['t']) - target_unix))
-    return {'price': float(closest['p']), 'timestamp': int(closest['t'])}
+
+    # Restrict to snapshots AT OR BEFORE target_unix to avoid post-resolution leakage.
+    # Polymarket endDate is often set hours after the actual match resolution, so even
+    # snapshots "near" endDate can be post-result (vig=0, prices 0.99/0.01).
+    pre_target = [h for h in history if int(h['t']) <= target_unix]
+    if pre_target:
+        # Closest snapshot at or before target
+        closest = max(pre_target, key=lambda x: int(x['t']))
+        return {'price': float(closest['p']), 'timestamp': int(closest['t'])}
+
+    # No pre-target snapshot — market wasn't trading before our target time.
+    # Return None rather than fall back to post-resolution data.
+    return None
 
 
 def fetch_prices(force=False):

@@ -73,16 +73,20 @@ def _check_leakage(df):
         # not auto-dropped; just flagged
 
     # 3. snapshot_ts after pm_endDate (sampled resolved price)
+    # Note: pd.to_datetime with 'Z' suffix returns tz-aware. Direct .astype('int64')
+    # on tz-aware Series can produce wrong magnitude in recent pandas. Use the
+    # explicit .timestamp() method per row instead.
     if 'snapshot_ts' in df.columns and 'pm_endDate' in df.columns:
         try:
-            end_unix = pd.to_datetime(df['pm_endDate']).astype('int64') // 10**9
+            end_dt = pd.to_datetime(df['pm_endDate'], utc=True)
+            end_unix = end_dt.apply(lambda x: int(x.timestamp()))
             late = df['snapshot_ts'] > end_unix
             if late.any():
                 n = int(late.sum())
                 warnings.append(f"{n} snapshots taken AFTER pm_endDate — dropping (would be post-resolution)")
                 df = df[~late].reset_index(drop=True)
-        except Exception:
-            pass
+        except Exception as e:
+            warnings.append(f"snapshot/endDate comparison failed: {e}")
 
     # 4. PM closing line exactly 0 or 1 (already resolved)
     deg = (df['team1_close_odds'] <= 0.0) | (df['team1_close_odds'] >= 1.0) | \
