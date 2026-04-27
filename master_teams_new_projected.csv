@@ -1,0 +1,318 @@
+Region,League,Year,Dataset,Team,Team_WAR,WAR_per_Game,Players,GP,W,L,W_pct,Projected_Team_WAR,Proj_WAR_per_Game
+Korea,LCK,2023,full year (per-game derived),T1,125.89,1.049,"Zeus, Oner, Faker, Gumayusi, Keria",120,74,46,0.6167,117.66,0.98
+Korea,LCK,2023,full year (per-game derived),Gen.G,102.49,0.94,"Doran, Peanut, Chovy, Peyz, Delight",109,81,28,0.7431,95.85,0.879
+Korea,LCK,2023,full year (per-game derived),KT Rolster,95.05,0.834,"Kiin, Cuzz, Bdd, Aiming, Lehends",114,79,35,0.693,89.34,0.784
+Korea,LCK,2023,full year (per-game derived),Dplus Kia,77.7,0.883,"Canna, Canyon, ShowMaker, Deft, Kellin",88,52,36,0.5909,72.31,0.822
+Korea,LCK,2023,full year (per-game derived),Hanwha Life Esports,46.94,0.439,"Kingen, Clid, Zeka, Viper, Life",107,59,48,0.5514,46.87,0.438
+Korea,LCK,2023,full year (per-game derived),Liiv SANDBOX,38.49,0.423,"Burdol, Willer, Clozer, Envyy/Teddy, Kael",91,37,54,0.4066,38.33,0.421
+Korea,LCK,2023,full year (per-game derived),HANJIN BRION,30.75,0.346,"Morgan, UmTi, Karis, Hena, Effort",89,28,61,0.3146,31.33,0.352
+Korea,LCK,2023,full year (per-game derived),DN SOOPers,15.71,0.189,"DuDu, YoungJae, BuLLDoG, Taeyoon, Jun",83,27,56,0.3253,19.96,0.24
+Korea,LCK,2023,full year (per-game derived),DRX,-4.99,-0.055,"Rascal, Croco, FATE, Paduck/deokdam, BeryL",90,28,62,0.3111,2.09,0.023
+Korea,LCK,2023,full year (per-game derived),Nongshim RedForce,-11.27,-0.133,"DnDn, Sylvie, FIESTA, vital/Jiwoo, Peter",85,22,63,0.2588,-5.71,-0.067
+Korea,LCK,2024,full year (per-game derived),Gen.G,117.19,1.138,"Kiin, Canyon, Chovy, Peyz, Lehends",103,86,17,0.835,105.65,1.026
+Korea,LCK,2024,full year (per-game derived),Hanwha Life Esports,104.9,0.937,"Doran, Peanut, Zeka, Viper, Delight",112,78,34,0.6964,101.36,0.905
+Korea,LCK,2024,full year (per-game derived),T1,82.32,0.722,"Zeus, Oner, Faker, Gumayusi, Keria",114,72,42,0.6316,92.03,0.807
+Korea,LCK,2024,full year (per-game derived),KT Rolster,80.98,0.835,"PerfecT, Pyosik, Bdd, Deft, BeryL",97,50,47,0.5155,67.83,0.699
+Korea,LCK,2024,full year (per-game derived),Dplus Kia,64.43,0.58,"Kingen, Lucid, ShowMaker, Aiming, Kellin",111,59,52,0.5315,65.04,0.586
+Korea,LCK,2024,full year (per-game derived),DN SOOPers,48.35,0.537,"DuDu, Cuzz, BuLLDoG, Leaper/Bull, Andil",90,39,51,0.4333,52.07,0.579
+Korea,LCK,2024,full year (per-game derived),BNK FEARX,33.15,0.377,"Clear, Raptor/Willer, Clozer, Hena, Execute",88,34,54,0.3864,37.07,0.421
+Korea,LCK,2024,full year (per-game derived),DRX,25.83,0.311,"Rascal, Sponge, kyeahoo/SeTab, Teddy, Pleata",83,21,62,0.253,37.53,0.452
+Korea,LCK,2024,full year (per-game derived),Nongshim RedForce,20.27,0.241,"DnDn, Sylvie, Callme/Fisher, Jiwoo, Peter",84,27,57,0.3214,15.4,0.183
+Korea,LCK,2024,full year (per-game derived),HANJIN BRION,8.21,0.1,"Morgan, GIDEON/YoungJae, Karis, Envyy, Pollu",82,16,66,0.1951,13.28,0.162
+Korea,LCK,2025,full year (per-game derived),Hanwha Life Esports,109.51,0.905,"Zeus, Peanut, Zeka, Viper, Delight",121,76,45,0.6281,107.82,0.891
+Korea,LCK,2025,full year (per-game derived),Gen.G,100.05,0.827,"Kiin, Canyon, Chovy, Ruler, Duro",121,90,31,0.7438,100.37,0.83
+Korea,LCK,2025,full year (per-game derived),T1,97.25,0.846,"Doran, Oner, Faker, Gumayusi, Keria",115,72,43,0.6261,89.08,0.775
+Korea,LCK,2025,full year (per-game derived),KT Rolster,68.07,0.597,"PerfecT, Cuzz, Bdd, deokdam, Peter",114,54,60,0.4737,60.96,0.535
+Korea,LCK,2025,full year (per-game derived),Dplus Kia,65.14,0.497,"Siwoo, Lucid, ShowMaker, Aiming, BeryL",131,73,58,0.5573,67.16,0.513
+Korea,LCK,2025,full year (per-game derived),BNK FEARX,61.68,0.587,"Clear, Raptor, VicLa, Diable, Kellin",105,46,59,0.4381,58.84,0.56
+Korea,LCK,2025,full year (per-game derived),HANJIN BRION,53.99,0.535,"Morgan, Croco, Clozer, Hype, Pollu",101,39,62,0.3861,42.84,0.424
+Korea,LCK,2025,full year (per-game derived),DN SOOPers,25.89,0.294,"DuDu, Pyosik, BuLLDoG, Berserker, Life",88,21,67,0.2386,38.2,0.434
+Korea,LCK,2025,full year (per-game derived),Nongshim RedForce,18.68,0.16,"Kingen, GIDEON, Calix, Jiwoo, Lehends",117,46,71,0.3932,20.76,0.177
+Korea,LCK,2025,full year (per-game derived),DRX,11.01,0.114,"Rich, Sponge, Ucal/kyeahoo, Teddy, Andil",97,38,59,0.3918,15.71,0.162
+Korea,LCK,2026,full year (per-game derived),Hanwha Life Esports,130.43,4.076,"Zeus, Kanavi, Zeka, Gumayusi, Delight",32,19,13,0.5938,111.47,3.483
+Korea,LCK,2026,full year (per-game derived),Gen.G,127.68,3.451,"Kiin, Canyon, Chovy, Ruler, Duro",37,29,8,0.7838,103.61,2.8
+Korea,LCK,2026,full year (per-game derived),KT Rolster,104.59,2.988,"PerfecT, Cuzz, Bdd, Aiming, Effort",35,22,13,0.6286,93.82,2.681
+Korea,LCK,2026,full year (per-game derived),BNK FEARX,55.58,1.158,"Clear, Raptor, VicLa, Diable, Kellin",48,23,25,0.4792,53.26,1.11
+Korea,LCK,2026,full year (per-game derived),Nongshim RedForce,51.92,1.403,"Kingen, Sponge, Scout, Taeyoon, Lehends",37,17,20,0.4595,49.15,1.328
+Korea,LCK,2026,full year (per-game derived),DN SOOPers,34.66,0.753,"DuDu, Pyosik, Clozer, deokdam, Peter",46,18,28,0.3913,40.4,0.878
+Korea,LCK,2026,full year (per-game derived),Dplus Kia,28.71,0.563,"Siwoo, Lucid, ShowMaker, Smash, Career",51,26,25,0.5098,48.64,0.954
+Korea,LCK,2026,full year (per-game derived),T1,21.14,0.604,"Doran, Oner, Faker, Peyz, Keria",35,20,15,0.5714,64.09,1.831
+Korea,LCK,2026,full year (per-game derived),HANJIN BRION,14.36,0.41,"Casting, GIDEON, Roamer/Loki, Teddy, Namgung",35,10,25,0.2857,29.44,0.841
+Korea,LCK,2026,full year (per-game derived),Kiwoom DRX,-6.89,-0.138,"Rich, Willer, Ucal, Jiwoo, Andil",50,19,31,0.38,6.73,0.135
+Korea,LCK CL,2023,full year (per-game derived),Dplus Kia Challengers,84.49,0.676,"Thanatos, Lucid, Pullbae, Rahel, Loopy/Bible",125,82,43,0.656,80.84,0.647
+Korea,LCK CL,2023,full year (per-game derived),Hanwha Life Esports Challengers,67.5,0.655,"Rooster, Guwon, Roamer, Lure, Duro",103,60,43,0.5825,64.58,0.627
+Korea,LCK CL,2023,full year (per-game derived),Nongshim Esports Academy,62.6,0.602,"Mihile, Sounda, Callme, Jiwoo/vital, Luon",104,64,40,0.6154,57.88,0.557
+Korea,LCK CL,2023,full year (per-game derived),DRX Challengers,58.07,0.514,"Clear/Frog, Sponge, SeTab, Pleata, Piero",113,70,43,0.6195,55.04,0.487
+Korea,LCK CL,2023,full year (per-game derived),T1 Esports Academy,53.35,0.534,"Dal, Forest, Bay, Smash, Baut",100,46,54,0.46,53.13,0.531
+Korea,LCK CL,2023,full year (per-game derived),KT Rolster Challengers,47.25,0.477,"PerfecT/Castle, HamBak, Feisty, Hype, Way",99,58,41,0.5859,46.96,0.474
+Korea,LCK CL,2023,full year (per-game derived),Gen.G Global Academy,39.78,0.442,"Zest, Winner, Quid/Ophelia, Pdx, Lospa",90,34,56,0.3778,38.34,0.426
+Korea,LCK CL,2023,full year (per-game derived),Liiv SANDBOX Youth,23.3,0.271,"DDahyuk, Vincenzo, Guti, Diable, PlanB",86,28,58,0.3256,25.24,0.293
+Korea,LCK CL,2023,full year (per-game derived),DN SOOPers Challengers,7.78,0.095,"IlllIma, Courage, Cleaver, Bull, Andil",82,23,59,0.2805,11.23,0.137
+Korea,LCK CL,2023,full year (per-game derived),HANJIN BRION Challengers,2.8,0.034,"Frim, Raptor, Ivory, Enosh, Pollu",82,27,55,0.3293,8.96,0.109
+Korea,LCK CL,2024,full year (per-game derived),KT Rolster Challengers,94.76,0.803,"Casting, HamBak, Zinie, Hype, Way",118,83,35,0.7034,84.39,0.715
+Korea,LCK CL,2024,full year (per-game derived),Nongshim Esports Academy,80.58,0.79,"Mihile, Sounda/Carim, Calix, vital, Luon",102,50,52,0.4902,70.23,0.689
+Korea,LCK CL,2024,full year (per-game derived),BNK FEARX Youth,76.4,0.78,"Soboro/Janus, Willer/Raptor, Daystar, Diable, Duro",98,47,51,0.4796,74.39,0.759
+Korea,LCK CL,2024,full year (per-game derived),Hanwha Life Esports Challengers,67.92,0.641,"Rooster, Grizzly, Loki, Lure, Baut",106,56,50,0.5283,63.61,0.6
+Korea,LCK CL,2024,full year (per-game derived),DN SOOPers Challengers,61.49,0.591,"Lancer, Courage, Pungyeon, Taeyoon, Quantum",104,49,55,0.4712,50.81,0.489
+Korea,LCK CL,2024,full year (per-game derived),Gen.G Global Academy,59.61,0.67,"HorangE, Toye, Starlit, Slayer, Namgung",89,25,64,0.2809,56.96,0.64
+Korea,LCK CL,2024,full year (per-game derived),Dplus Kia Challengers,50.62,0.418,"Siwoo, Sharvel, Saint, Wayne/Rahel, Loopy",121,79,42,0.6529,53.2,0.44
+Korea,LCK CL,2024,full year (per-game derived),DRX Challengers,47.4,0.545,"Frog/Racerr, Kania/Zephyr, SeTab/kyeahoo, Paduck, Career/Berr",87,36,51,0.4138,46.14,0.53
+Korea,LCK CL,2024,full year (per-game derived),HANJIN BRION Challengers,34.31,0.369,"Kangin, DDoiV, Ivory, Enosh, Effort",93,40,53,0.4301,35.22,0.379
+Korea,LCK CL,2024,full year (per-game derived),T1 Esports Academy,16.14,0.155,"Dal, Guwon, Poby, Smash, Rekkles",104,46,58,0.4423,20.84,0.2
+Korea,LCK CL,2025,full year (per-game derived),T1 Esports Academy,101.76,0.808,"Haetae, Vincenzo, Poby, Smash, Cloud",126,73,53,0.5794,74.83,0.594
+Korea,LCK CL,2025,full year (per-game derived),Hanwha Life Esports Challengers,92.41,0.953,"Rooster, Grizzly, Tempester, Pyeonsik, Bluffing",97,43,54,0.4433,83.9,0.865
+Korea,LCK CL,2025,full year (per-game derived),DRX Challengers,69.47,0.637,"Frog, Juhan, kyeahoo/Ucal, LazyFeel, Pleata",109,60,49,0.5505,64.36,0.59
+Korea,LCK CL,2025,full year (per-game derived),Gen.G Global Academy,63.74,0.559,"Hanbyeol, Winner, Kemish, About, Namgung",114,48,66,0.4211,58.74,0.515
+Korea,LCK CL,2025,full year (per-game derived),BNK FEARX Youth,60.67,0.449,"Soboro, Willer, Daystar, Envyy/Enosh, Career",135,71,64,0.5259,66.18,0.49
+Korea,LCK CL,2025,full year (per-game derived),DN SOOPers Challengers,55.1,0.459,"Lancer, DDoiV, Pungyeon, Slayer, Quantum",120,62,58,0.5167,57.18,0.476
+Korea,LCK CL,2025,full year (per-game derived),KT Rolster Challengers,48.6,0.442,"Casting, YoungJae, Zinie, Paduck, Way",110,78,32,0.7091,53.65,0.488
+Korea,LCK CL,2025,full year (per-game derived),Nongshim Esports Academy,41.07,0.411,"Kangin, Sylvie, Fisher, vital/Trigger, Crack",100,45,55,0.45,43.13,0.431
+Korea,LCK CL,2025,full year (per-game derived),Dplus Kia Challengers,26.06,0.31,"Jaehyuk, Sharvel, Garden, Wayne, Berr",84,33,51,0.3929,22.78,0.271
+Korea,LCK CL,2025,full year (per-game derived),HANJIN BRION Challengers,13.39,0.15,"DDahyuk, Ellim, Starlit, Bull, Kice",89,29,60,0.3258,9.81,0.11
+Korea,LCK CL,2026,full year (per-game derived),T1 Esports Academy,150.21,2.889,"Haetae, Painter, Guti, Cypher, Cloud",52,33,19,0.6346,103.95,1.999
+Korea,LCK CL,2026,full year (per-game derived),Nongshim Esports Academy,65.98,1.245,"Janus, Mihawk, SeTab, Lucy, Pleata",53,35,18,0.6604,52.76,0.995
+Korea,LCK CL,2026,full year (per-game derived),BNK FEARX Youth,58.89,1.732,"Kangin, Zephyr, FIESTA, Slayer, Luon",34,13,21,0.3824,48.5,1.426
+Korea,LCK CL,2026,full year (per-game derived),KT Rolster Challengers,51.5,1.144,"Sero, Sylvie, Hwichan, FenRir, Effort",45,27,18,0.6,41.04,0.912
+Korea,LCK CL,2026,full year (per-game derived),Dplus Kia Challengers,44.41,1.234,"Jaehyuk, Sharvel, Garden, Wayne, Loopy",36,20,16,0.5556,32.92,0.914
+Korea,LCK CL,2026,full year (per-game derived),Kiwoom DRX Challengers,39.91,0.713,"Frog, Winner, AKaJe, LazyFeel, Minous",56,28,28,0.5,16.93,0.302
+Korea,LCK CL,2026,full year (per-game derived),DN SOOPers Challengers,31.16,0.708,"Lancer, DDoiV, Flip, Enosh, Quantum",44,23,21,0.5227,32.57,0.74
+Korea,LCK CL,2026,full year (per-game derived),Hanwha Life Esports Challengers,29.29,0.651,"Panther, Jackal, Cracker, Pyeonsik, Bluffing",45,19,26,0.4222,30.99,0.689
+Korea,LCK CL,2026,full year (per-game derived),HANJIN BRION Challengers,8.87,0.24,"DDahyuk, Dinai, Tempester, OddEye, PlanB",37,11,26,0.2973,19.06,0.515
+Korea,LCK CL,2026,full year (per-game derived),Gen.G Global Academy,-18.5,-0.578,"Ripple, Courage, Kemish, MUDAI, Lumos",32,8,24,0.25,-15.45,-0.483
+Europe,LEC,2023,full year (per-game derived),G2 Esports,118.12,1.554,"BrokenBlade, Yike, Caps, Hans Sama, Mikyx",76,56,20,0.7368,108.16,1.423
+Europe,LEC,2023,full year (per-game derived),Team Vitality,78.83,1.752,"Photon, Bo, Perkz, Upset, Kaiser",45,21,24,0.4667,71.51,1.589
+Europe,LEC,2023,full year (per-game derived),MAD Lions KOI,67.61,0.805,"Chasy, Elyoya, Nisqy, Carzzy, Hylissang",84,43,41,0.5119,64.81,0.772
+Europe,LEC,2023,full year (per-game derived),Fnatic,66.25,1.004,"Oscarinin, Razork, Humanoid, Noah, Trymbi",66,34,32,0.5152,63.25,0.958
+Europe,LEC,2023,full year (per-game derived),Excel Esports,49.39,0.95,"Odoamne, Peach, Abbedagge, Patrik, LIMIT",52,19,33,0.3654,47.75,0.918
+Europe,LEC,2023,full year (per-game derived),Team BDS,30.36,0.474,"Adam, Sheo, nuc, Crownie, Labrov",64,35,29,0.5469,32.73,0.511
+Europe,LEC,2023,full year (per-game derived),Team Heretics,30.21,0.687,"Evi, Jankos, Vetheo/Ruby, Jackspektra/Flakked, Mersa",44,19,25,0.4318,33.64,0.765
+Europe,LEC,2023,full year (per-game derived),Astralis,22.43,0.534,"Finn, 113, LIDER/Dajor, Kobbe, Execute",42,17,25,0.4048,31.74,0.756
+Europe,LEC,2023,full year (per-game derived),KOI,18.4,0.361,"Szygenda, Malrang, Larssen, Comp",51,21,30,0.4118,22.54,0.442
+Europe,LEC,2023,full year (per-game derived),SK Gaming,18.22,0.35,"Irrelevant, Markoon, Sertuss, 3XA, Doss",52,23,29,0.4423,23.27,0.448
+Europe,LEC,2024,full year (per-game derived),G2 Esports,108.65,1.235,"BrokenBlade, Yike, Caps, Hans Sama, Mikyx",88,66,22,0.75,105.21,1.196
+Europe,LEC,2024,full year (per-game derived),Fnatic,90.48,1.064,"Oscarinin, Razork, Humanoid, Noah, Jun",85,49,36,0.5765,85.18,1.002
+Europe,LEC,2024,full year (per-game derived),Team BDS,68.16,0.841,"Adam, Sheo, nuc, Ice, Labrov",81,46,35,0.5679,60.15,0.743
+Europe,LEC,2024,full year (per-game derived),Team Vitality,64.13,1.394,"Photon, Daglas, Vetheo, Carzzy, Hylissang",46,20,26,0.4348,65.38,1.421
+Europe,LEC,2024,full year (per-game derived),MAD Lions KOI,55.53,0.74,"Myrwn, Elyoya, Fresskowy, Supa, Alvaro",75,33,42,0.44,58.85,0.785
+Europe,LEC,2024,full year (per-game derived),SK Gaming,46.04,0.885,"Irrelevant, ISMA, Nisqy, 3XA, Doss",52,25,27,0.4808,51.94,0.999
+Europe,LEC,2024,full year (per-game derived),GiantX,35.44,0.738,"Odoamne/Th3Antonio, Peach/Juhan, Jackies, Patrik, IgNar",48,16,32,0.3333,44.05,0.918
+Europe,LEC,2024,full year (per-game derived),Karmine Corp,25.06,0.643,"Canna/Cabochard, Closer/Bo, Vladi/SAKEN, Upset, Targamas",39,14,25,0.359,34.6,0.887
+Europe,LEC,2024,full year (per-game derived),Rogue,-19.13,-0.66,"Finn, Markoon, Larssen, Comp, Zoelys",29,7,22,0.2414,14.96,0.516
+Europe,LEC,2024,full year (per-game derived),Team Heretics,-27.78,-0.617,"Wunder, Jankos, Zwyroo, Flakked, Trymbi",45,18,27,0.4,0.25,0.006
+Europe,LEC,2025,full year (per-game derived),Movistar KOI,96.02,1.157,"Myrwn, Elyoya, Jojopyun, Supa, Alvaro",83,47,36,0.5663,89.61,1.08
+Europe,LEC,2025,full year (per-game derived),Karmine Corp,87.32,1.027,"Canna, Yike, Vladi, Caliste, Targamas",85,53,32,0.6235,86.95,1.023
+Europe,LEC,2025,full year (per-game derived),Fnatic,85.73,1.072,"Oscarinin, Razork, Humanoid, Upset, Mikyx",80,50,30,0.625,86.26,1.078
+Europe,LEC,2025,full year (per-game derived),Team BDS,84.07,1.681,"Irrelevant, 113, nuc, Ice, Parus",50,18,32,0.36,81.4,1.628
+Europe,LEC,2025,full year (per-game derived),G2 Esports,68.17,0.934,"BrokenBlade, SkewMond, Caps, Hans Sama, Labrov",73,50,23,0.6849,82.24,1.127
+Europe,LEC,2025,full year (per-game derived),GiantX,55.21,1.004,"Lot, ISMA, Jackies, Noah, Jun",55,25,30,0.4545,58.13,1.057
+Europe,LEC,2025,full year (per-game derived),Team Vitality,48.19,0.964,"Naak Nako, Lyncas, Czajek, Carzzy, Nisqy/Fleshy",50,21,29,0.42,52.72,1.054
+Europe,LEC,2025,full year (per-game derived),Rogue,32.03,1.104,"Adam, Malrang, Larssen, Patrik, Execute",29,6,23,0.2069,36.55,1.26
+Europe,LEC,2025,full year (per-game derived),Team Heretics,24.99,0.463,"Carlsen, Sheo, Kamiloo, Flakked, Stend",54,20,34,0.3704,35.1,0.65
+Europe,LEC,2025,full year (per-game derived),SK Gaming,-39.79,-1.075,"JNX, Boukada, RKR, Keduii, Loopy",37,8,29,0.2162,1.72,0.046
+Europe,LEC,2026,full year (per-game derived),Karmine Corp,90.18,2.437,"Canna, Yike, kyeahoo, Caliste, Busio",37,25,12,0.6757,79.83,2.158
+Europe,LEC,2026,full year (per-game derived),Natus Vincere,82.02,2.734,"Maynter, Rhilech, Poby, SamD, Parus",30,16,14,0.5333,79.75,2.658
+Europe,LEC,2026,full year (per-game derived),G2 Esports,76.78,2.327,"BrokenBlade, SkewMond, Caps, Hans Sama, Labrov",33,23,10,0.697,77.56,2.35
+Europe,LEC,2026,full year (per-game derived),Team Vitality,75.08,2.208,"Naak Nako, Lyncas, Humanoid, Carzzy, Fleshy",34,21,13,0.6176,71.93,2.116
+Europe,LEC,2026,full year (per-game derived),Movistar KOI,72.83,2.207,"Myrwn, Elyoya, Jojopyun, Supa, Alvaro",33,19,14,0.5758,80.13,2.428
+Europe,LEC,2026,full year (per-game derived),GiantX,53.52,1.529,"Lot, ISMA, Jackies, Noah, Jun",35,18,17,0.5143,53.92,1.541
+Europe,LEC,2026,full year (per-game derived),Shifters,41.34,2.067,"Rooster, Boukada, nuc, Paduck, Trymbi",20,5,15,0.25,46.1,2.305
+Europe,LEC,2026,full year (per-game derived),Fnatic,10.65,0.426,"Empyros, Razork, Vladi, Upset, Lospa",25,8,17,0.32,48.33,1.933
+Europe,LEC,2026,full year (per-game derived),SK Gaming,3.87,0.143,"Wunder, Skeanz, LIDER, Jopa, Mikyx",27,8,19,0.2963,21.98,0.814
+Europe,LEC,2026,full year (per-game derived),Team Heretics,-2.47,-0.082,"Tracyn, Sheo, Serin, Ice, Way/Stend",30,9,21,0.3,57.2,1.907
+Europe,LES,2023,full year (per-game derived),Rebels Gaming,134.48,3.056,"R4VEN, AHaHaCiK, Xico, Rayito, Obstinatus",44,24,20,0.5455,113.39,2.577
+Europe,LES,2023,full year (per-game derived),Fnatic TQ,125.22,2.981,"Oscarinin, Rabble, Nafkelah, BEAN, Advienne",42,20,22,0.4762,97.66,2.325
+Europe,LES,2023,full year (per-game derived),Movistar KOI,110.03,1.804,"Marky, ISMA, Fresskowy, Supa, Alvaro",61,40,21,0.6557,99.96,1.639
+Europe,PRM,2023,full year (per-game derived),SK Gaming Prime,95.99,1.778,"JNX, Lurox, FEBIVEN, Keduii, Prime",54,39,15,0.7222,86.81,1.608
+Europe,PRM,2023,full year (per-game derived),Unicorns of Love Sexy Edition,94.39,1.6,"Venour, CaD/Peach, Mask, Fun K3y, Lekcyc",59,43,16,0.7288,84.35,1.43
+Europe,LFL,2023,full year (per-game derived),BK ROG Esports,88.16,1.876,"Howling, Pridestalkr, Czekolad, Trigger, Veignorem",47,25,22,0.5319,75.77,1.612
+Europe,PRM,2023,full year (per-game derived),Eintracht Spandau,81.69,1.776,"Pride, Zanzarah, Special, Smiley, Lilipp",46,27,19,0.587,74.2,1.613
+Europe,LFL,2023,full year (per-game derived),Team GO,77.92,1.237,"Ragner, Lyncas, Toucouille, Jezu, kamilius",63,38,25,0.6032,69.81,1.108
+Europe,LES,2023,full year (per-game derived),Giants,64.56,1.435,"Th3Antonio/Scarface, Xerxe/Alby, Decay, Attila, whiteinn",45,23,22,0.5111,60.61,1.347
+Europe,LES,2023,full year (per-game derived),Los Heretics,63.33,1.319,"iBo, bluerzor, Zwyroo, Flakked/Jackspektra, marlon",48,29,19,0.6042,57.45,1.197
+Europe,LFL,2023,full year (per-game derived),LDLC OL,62.89,1.463,"Kryze, White, Backlund, Jeskla, Zoelys",43,24,19,0.5581,55.12,1.282
+Europe,PRM,2023,full year (per-game derived),MOUZ NXT,60.32,1.257,"Carlsen, Alexx, Sencux, Kynetic, Tore",48,23,25,0.4792,57.36,1.195
+Europe,PRM,2023,full year (per-game derived),Eintracht Frankfurt,58.92,1.637,"Vertigo, Don Arts, ZaZee, DizL, Vaunted",36,10,26,0.2778,55.64,1.546
+Europe,PRM,2023,full year (per-game derived),Berlin International Gaming,56.65,1.049,"Vizicsacsi, Rulfchen, Kaymin, HARPOON, Leon",54,30,24,0.5556,54.63,1.012
+Europe,LES,2023,full year (per-game derived),Finetwork KOI,53.71,1.119,"Sinmivak, Koldo, Baca, Jopa, Stend",48,21,27,0.4375,51.48,1.072
+Europe,LES,2023,full year (per-game derived),BISONS ECLUB,51.41,1.118,"Myrwn, NoName/D4nKa, Random, Legolas, Oscure",46,26,20,0.5652,52.31,1.137
+Europe,LFL,2023,full year (per-game derived),Karmine Corp,49.83,1.159,"Cabochard, Cinkrof/Skeanz, SAKEN, Caliste/Kaori, Targamas/whiteinn",43,27,16,0.6279,43.62,1.014
+Europe,LFL,2023,full year (per-game derived),Team BDS Academy,46.68,1.086,"Agresivoo, MAXI, RKR, xMatty, Erdote",43,19,24,0.4419,42.44,0.987
+Europe,LFL,2023,full year (per-game derived),Aegis,38.98,0.829,"Lot, SkewMond, Eika, Shiganari, Hantera",47,22,25,0.4681,36.59,0.779
+Europe,LFL,2023,full year (per-game derived),GameWard,38.54,0.964,"Badlulu, Eckas, twohoyrz, Peco, Raxxo",40,17,23,0.425,35.93,0.898
+Europe,LES,2023,full year (per-game derived),Barça eSports,37.32,0.848,"WhiteKnight, Hadess/Maxlore, SAJATOR, Deadly, Efias",44,24,20,0.5455,41.96,0.954
+Europe,LFL,2023,full year (per-game derived),Solary,32.7,0.779,"Melonik, Shlatan, Peng, TakeSet, Steeelback",42,21,21,0.5,31.49,0.75
+Europe,LFL,2023,full year (per-game derived),Vitality.Bee,31.39,0.713,"PatkicaA/Scarface, Daglas, Czajek, Neon/Innaxe, JACTROLL",44,22,22,0.5,31.9,0.725
+Europe,PRM,2023,full year (per-game derived),GamerLegion,28.48,0.814,"Tracyn, Ferret/Yohan, ESCIK/Phantomles, Asza/jinjo, Visdom",35,11,24,0.3143,32.51,0.929
+Europe,PRM,2023,full year (per-game derived),FC Schalke 04 Esports,28.3,0.643,"Sacre, Afroboi, Simpli, Mishi, Seal",44,23,21,0.5227,31.99,0.727
+Europe,PRM,2023,full year (per-game derived),NNO Prime,17.81,0.495,"Flamer, Lamabear, Matislaw, Notiko/zamulek, DuaLL/Saviour",36,6,30,0.1667,29.98,0.833
+Europe,LES,2023,full year (per-game derived),UCAM Esports,13.23,0.368,"Doxy, Mart, Hatrixx, Rafitta, Kadir",36,12,24,0.3333,23.21,0.645
+Europe,LFL,2023,full year (per-game derived),IziDream,-15.64,-0.434,"Kio, Djoko, Milica/Nomanz, Bung/Rayito, Klaj/Twiizt",36,9,27,0.25,0.08,0.002
+Europe,PRM,2023,full year (per-game derived),E WIE EINFACH E-SPORTS,-19.55,-0.543,"Ventair, D4nKa/Obsess, Nite, Tazaku, Max1",36,12,24,0.3333,-1.94,-0.054
+Europe,LES,2023,full year (per-game derived),Guasones,-22.95,-0.638,"Dreedy, Akre/Memento, Hydra/Ronaldo, zamulek, DuaLL/Mystiques",36,6,30,0.1667,5.28,0.147
+Europe,LFL,2024,full year (per-game derived),Team BDS Academy,120.69,2.235,"JNX, SkewMond, RKR, Keduii, Parus",54,42,12,0.7778,107.88,1.998
+Europe,LES,2024,full year (per-game derived),Ramboot Club,116.57,2.429,"iBo, Leb, twohoyrz, Rin, Mxe",48,28,20,0.5833,101.37,2.112
+Europe,LFL,2024,full year (per-game derived),BK ROG Esports,113.59,2.469,"Howling, Rhilech, Czekolad, SamD, Hantera",46,25,21,0.5435,105.61,2.296
+Europe,LFL,2024,full year (per-game derived),Karmine Corp Blue,107.76,1.996,"Maynter, 113, Vladi/Abbedagge, Caliste, Fleshy",54,38,16,0.7037,97.73,1.81
+Europe,LES,2024,full year (per-game derived),GIANTX iTero,106.37,2.007,"R4VEN/Th3Antonio, Peach/Juhan, Feisty, Aetinoth, seaz",53,27,26,0.5094,93.61,1.766
+Europe,LES,2024,full year (per-game derived),Guasones,90.0,1.731,"Spooder, Thayger, Xico, Syzyfek, Farfetch",52,24,28,0.4615,79.21,1.523
+Europe,PRM,2024,full year (per-game derived),Unicorns of Love Sexy Edition,87.44,1.534,"Shelfmade/Addusto, Lurox, TolanD, xMatty, Piero",57,37,20,0.6491,75.7,1.328
+Europe,LES,2024,full year (per-game derived),Los Heretics,82.82,1.593,"Carlsen, Xerxe, Sertuss, Jackspektra, whiteinn",52,38,14,0.7308,71.13,1.368
+Europe,PRM,2024,full year (per-game derived),NNO Prime,73.4,1.288,"Scarface, Shlatan, Serin, Shiganari, Lucky",57,33,24,0.5789,64.58,1.133
+Europe,LES,2024,full year (per-game derived),UCAM Esports,70.26,1.277,"Sinmivak/ACD, Koldo, Baca, Kenal, Obstinatus",55,28,27,0.5091,69.69,1.267
+Europe,LFL,2024,full year (per-game derived),Vitality.Bee,70.06,1.297,"Naak Nako, Daglas/Selfmade, Czajek, Jopa, Stend",54,31,23,0.5741,68.46,1.268
+Europe,PRM,2024,full year (per-game derived),FC Schalke 04 Esports,69.54,1.449,"Sacre, Cboi, Simpli, Peco, Twiizt",48,26,22,0.5417,52.64,1.097
+Europe,PRM,2024,full year (per-game derived),Eintracht Spandau,65.16,1.164,"Vertigo, Zanzarah, PowerOfEvil, Fun K3y, Lilipp",56,35,21,0.625,70.04,1.251
+Europe,PRM,2024,full year (per-game derived),Austrian Force willhaben,62.98,1.26,"Tracyn, adi1, ESCIK, Woolite, Infoneral",50,27,23,0.54,50.77,1.015
+Europe,LFL,2024,full year (per-game derived),Gentle Mates,60.07,1.278,"Ragner, White, Eika, BAO, kamilius",47,19,28,0.4043,61.21,1.302
+Europe,PRM,2024,full year (per-game derived),Eintracht Frankfurt,55.95,1.554,"Agresivoo/Difference, Pabu, ZaZee, DizL, Tore",36,12,24,0.3333,56.53,1.57
+Europe,LES,2024,full year (per-game derived),Movistar KOI,55.43,1.205,"Marky, NoName, Random, Shy Carry, marlon",46,25,21,0.5435,46.58,1.013
+Europe,PRM,2024,full year (per-game derived),SK Gaming Prime,49.38,0.95,"Venour, Rabble, Diplex, Neon, LIMIT/Doss",52,30,22,0.5769,53.17,1.022
+Europe,LES,2024,full year (per-game derived),Case Esports,47.17,1.348,"Badlulu, MAXI, Javier, DenVoksne, Rhuckz",35,23,12,0.6571,41.54,1.187
+Europe,LES,2024,full year (per-game derived),Barça eSports,43.83,0.933,"WhiteKnight, Pridestalkr, SAJATOR, Legolas, Oscure",47,22,25,0.4681,47.64,1.014
+Europe,LES,2024,full year (per-game derived),LUA Gaming,43.49,2.416,"Sotsy, Sn1lle, Tsiperakos, Hazel, DuaLL",18,7,11,0.3889,44.92,2.496
+Europe,PRM,2024,full year (per-game derived),Berlin International Gaming,38.1,1.058,"Vizicsacsi, Densi, Sencux, ANDARIEL/Jeskla, Lekcyc/Leon",36,13,23,0.3611,45.92,1.276
+Europe,LFL,2024,full year (per-game derived),Team GO,32.23,0.658,"Lot, Boukada, Dajor/Six10, Jezu, Prime",49,23,26,0.4694,33.45,0.683
+Europe,LFL,2024,full year (per-game derived),Solary,31.63,0.879,"Kryze, Eckas, Decay, Innaxe, Myrtus",36,16,20,0.4444,47.18,1.311
+Europe,PRM,2024,full year (per-game derived),E WIE EINFACH E-SPORTS,24.43,0.679,"Flamer, D4nKa, Relative, Tazaku, Max1",36,15,21,0.4167,28.25,0.785
+Europe,LFL,2024,full year (per-game derived),Aegis,19.06,0.529,"Agresivoo/Badlulu, Citrus/Ryuzaki, Nafkelah/Naehyun, BEAN/Hid0, Veignorem",36,6,30,0.1667,32.63,0.906
+Europe,LFL,2024,full year (per-game derived),GameWard,11.92,0.298,"Pride, Zicssi, Peng, Matias, Steeelback",40,16,24,0.4,23.67,0.592
+Europe,LES,2024,full year (per-game derived),ZETA,2.14,0.059,"HeSSZero/Westlander, DahVys/Indecision, PrettyGRE/Siler, Attila/Mihai, FGG",36,8,28,0.2222,27.28,0.758
+Europe,LES,2024,full year (per-game derived),Rebels Gaming,-16.75,-0.465,"AHaHaCiK/naau, Special, ANDARIEL/BEAN, Lekcyc/minemaciek",36,9,27,0.25,25.23,0.701
+Europe,PRM,2024,full year (per-game derived),MOUZ NXT,-30.42,-0.845,"Fornoreason, Afroboi/Alex234, Kaymin, Dreilix, Nio/Vaunted",36,4,32,0.1111,-12.63,-0.351
+Europe,LFL,2024,full year (per-game derived),Team du Sud,-48.76,-1.354,"SLT, TynX, FEBIVEN, Coldraa, HONOR/marlon",36,10,26,0.2778,-9.58,-0.266
+Europe,LES,2025,full year (per-game derived),GIANTX iTero,121.13,1.835,"Badlulu, Ferret, Feisty, Aetinoth, Lospa",66,48,18,0.7273,110.61,1.676
+Europe,LES,2025,full year (per-game derived),Los Heretics,120.46,1.673,"Tracyn, Daglas, SAJATOR/Mercy9, Rin, Kaiser",72,46,26,0.6389,110.55,1.535
+Europe,LES,2025,full year (per-game derived),UCAM Esports,89.5,1.721,"Sinmivak, bluerzor/Koldo, ESCIK, ANDARIEL, iLEVI",52,26,26,0.5,74.36,1.43
+Europe,LFL,2025,full year (per-game derived),Karmine Corp Blue,86.13,1.09,"Maynter, Yukino, SlowQ, 3XA, Piero",79,49,30,0.6203,79.97,1.012
+Europe,PRM,2025,full year (per-game derived),Berlin International Gaming,85.47,1.257,"Shelfmade, Leb, Dajor, BEAN, LIMIT",68,50,18,0.7353,72.08,1.06
+Europe,PRM,2025,full year (per-game derived),Kaufland Hangry Knights,74.33,1.239,"Venour, Rabble, Random, Jeskla, Visdom",60,29,31,0.4833,66.7,1.112
+Europe,LES,2025,full year (per-game derived),Barça eSports,68.76,0.893,"WhiteKnight, Thayger, Czekolad, Legolas, whiteinn",77,39,38,0.5065,64.12,0.833
+Europe,LFL,2025,full year (per-game derived),BK ROG Esports,66.43,0.886,"Szygenda, Rhilech, OMON, Booshi, Doss",75,42,33,0.56,61.93,0.826
+Europe,LES,2025,full year (per-game derived),Movistar KOI Fénix,64.42,1.4,"Spooder, Eckas, Fresskowy, UNF0RGIVEN, kamilius/Treatz",46,21,25,0.4565,57.28,1.245
+Europe,LES,2025,full year (per-game derived),Ramboot Club,55.41,1.259,"Sotsy/Thien, NoName/MAXI, Baca, Coldraa/Unkn0wn5, Pyrka/Rhuckz",44,21,23,0.4773,50.75,1.153
+Europe,PRM,2025,full year (per-game derived),TeamOrangeGaming,55.15,0.836,"Smurfe, Cboi, Six10, Vzz, Infoneral",66,35,31,0.5303,46.64,0.707
+Europe,LFL,2025,full year (per-game derived),Galions,54.03,0.783,"Ragner, Xerxe, Serin, Jezu/HARPOON, Zoelys",69,44,25,0.6377,66.47,0.963
+Europe,LFL,2025,full year (per-game derived),Vitality.Bee,53.85,0.769,"JNX/Vertigo, Lurox, Vetheo, Jopa, Dekap/Fleshy",70,37,33,0.5286,57.82,0.826
+Europe,LFL,2025,full year (per-game derived),Solary,53.71,0.866,"Kryze, Markoon, Decay, TakeSet, Mersa",62,30,32,0.4839,53.38,0.861
+Europe,LES,2025,full year (per-game derived),LUA Gaming,53.47,1.215,"Marky, Sn1lle, Hydra, Shy Carry, Click",44,20,24,0.4545,49.16,1.117
+Europe,LES,2025,full year (per-game derived),Veni Vidi Vici,50.44,0.827,"CPM/iBo, Time, Miniduke, Rayito, Thomas",61,31,30,0.5082,49.08,0.805
+Europe,PRM,2025,full year (per-game derived),Dung Dynasty,50.07,2.177,"Agurin, KatEvolved, Innaxe, Efias",23,13,10,0.5652,44.92,1.953
+Europe,LFL,2025,full year (per-game derived),Ici Japon Corp. Esport,46.5,0.762,"Howling, Theocacs, Sertuss, SamD, Prime",61,31,30,0.5082,49.97,0.819
+Europe,PRM,2025,full year (per-game derived),CGN Esports,33.34,1.191,"Send0o, Kirei, Phantasm, Reptile, Lucky",28,17,11,0.6071,38.4,1.371
+Europe,PRM,2025,full year (per-game derived),Austrian Force willhaben,27.54,0.475,"NightSlayer, D4nKa, Nan0, Vaynedeta, HungryPanda",58,24,34,0.4138,30.03,0.518
+Europe,LFL,2025,full year (per-game derived),Gentle Mates,23.64,0.338,"Empyros, Zicssi, Eika, Comp, Erdote",70,37,33,0.5286,30.17,0.431
+Europe,PRM,2025,full year (per-game derived),Eintracht Frankfurt,21.63,0.441,"Sacre, Techoteco, ZaZee, Varry, Veignorem",49,21,28,0.4286,23.91,0.488
+Europe,LFL,2025,full year (per-game derived),Team BDS Academy,20.24,0.578,"Papiteero, Shlatan, Toffe, Mishi, Myrtus",35,8,27,0.2286,24.02,0.686
+Europe,PRM,2025,full year (per-game derived),Eintracht Spandau,16.0,0.41,"Pride, jokaa, PowerOfEvil, Broeki, Lilipp",39,12,27,0.3077,21.58,0.553
+Europe,PRM,2025,full year (per-game derived),E WIE EINFACH E-SPORTS,15.71,0.242,"Rocklho, Afroboi, Relative, Noz2k, Tockimo",65,31,34,0.4769,13.59,0.209
+Europe,PRM,2025,full year (per-game derived),Unicorns of Love Sexy Edition,10.78,0.2,"Fornoreason, White, Simpli, DenVoksne, seaz",54,24,30,0.4444,18.33,0.339
+Europe,PRM,2025,full year (per-game derived),ROSSMANN Centaurs,7.26,0.101,"Nice Guy Ben, Xagog, RoyalKanin, Syzyfek/Fun K3y, Wildenbruch",72,35,37,0.4861,14.42,0.2
+Europe,LFL,2025,full year (per-game derived),Joblife,4.7,0.098,"Leny, RAMES, Diplex, Deadly, Twiizt",48,17,31,0.3542,19.35,0.403
+Europe,LFL,2025,full year (per-game derived),GameWard,3.51,0.082,"Sotsy/Zest, Stormax, Backlund, Matias, HONOR",43,11,32,0.2558,11.23,0.261
+Europe,LES,2025,full year (per-game derived),ZETA,-18.88,-0.539,"Ethe/Sangrod, Nasser/ElOjoNinja, Xico, Adryh/Afriibi, escoX",35,8,27,0.2286,31.73,0.907
+Europe,LES,2025,full year (per-game derived),Guasones,-60.14,-2.227,"selenex, Infinity, Macaquino, ECSTASSY/Lelouch, Smarty",27,2,25,0.0741,-10.46,-0.387
+Europe,LFL,2026,full year (per-game derived),French Flair,89.28,4.058,"Adam, NattyNatt, SAKEN, 3XA, Targamas",22,15,7,0.6818,77.06,3.503
+Europe,PRM,2026,full year (per-game derived),TeamOrangeGaming,87.22,6.23,"zorenous, Woldjo, SAJATOR, Ryuk, Lilipp",14,6,8,0.4286,64.19,4.585
+Europe,PRM,2026,full year (per-game derived),Eintracht Spandau,77.13,3.214,"JNX, Xagog, PowerOfEvil, Keduii, seaz",24,15,9,0.625,74.01,3.084
+Europe,LFL,2026,full year (per-game derived),Galions,72.05,2.484,"Carlsen, Thayger, OMON, HARPOON, Zoelys",29,16,13,0.5517,54.81,1.89
+Europe,LFL,2026,full year (per-game derived),Solary,71.43,3.401,"Kryze, Zicssi, Jool, Aetinoth, Piero",21,17,4,0.8095,63.25,3.012
+Europe,PRM,2026,full year (per-game derived),Berlin International Gaming,69.88,3.328,"Irrelevant, Habubu, Reeker, Fun K3y, Kaiser",21,17,4,0.8095,78.7,3.748
+Europe,PRM,2026,full year (per-game derived),E WIE EINFACH E-SPORTS,55.02,3.439,"Vizicsacsi, Afroboi, Relative, Noz2k, Wildenbruch",16,8,8,0.5,37.96,2.372
+Europe,LFL,2026,full year (per-game derived),TLN Pirates,40.3,1.752,"Spooder, Stefan, Toffe, Axelent, Thomas",23,12,11,0.5217,36.53,1.588
+Europe,PRM,2026,full year (per-game derived),G2 NORD,37.62,1.636,"Shelfmade, Markoon, Toasty, Rin, Tockimo",23,12,11,0.5217,59.21,2.574
+Europe,LFL,2026,full year (per-game derived),Esprit Shōnen,32.51,4.644,"Leny, Kobs, xKenzuke, Avra, Mxe",7,3,4,0.4286,31.66,4.523
+Europe,LFL,2026,full year (per-game derived),Skillcamp,31.48,1.968,"Yeti, SPOOKY, Nafkelah, Deadly, Steeelback",16,4,12,0.25,29.66,1.854
+Europe,LFL,2026,full year (per-game derived),Vitality.Bee,20.69,1.379,"Potent, Dawciu, Czajek, Vizzpers/Yakkey, Dekap",15,6,9,0.4,18.27,1.218
+Europe,LFL,2026,full year (per-game derived),Joblife,18.82,0.896,"Vertigo, Shift, Czekolad, Comp, HungryPanda",21,7,14,0.3333,47.0,2.238
+Europe,PRM,2026,full year (per-game derived),Unicorns of Love Sexy Edition,18.79,0.817,"Fornoreason, White, RoyalKanin, DenVoksne, Twiizt",23,12,11,0.5217,15.27,0.664
+Europe,PRM,2026,full year (per-game derived),Kaufland Hangry Knights,15.71,1.208,"Venour, Lurox, Abbedagge, Exofeng, Pyrka",13,3,10,0.2308,55.72,4.286
+Europe,LFL,2026,full year (per-game derived),ZYB Esport,6.46,0.461,"Wao/Sleyer, Manaty, Nisqy, Jezu, Riippp",14,4,10,0.2857,27.96,1.997
+Europe,PRM,2026,full year (per-game derived),Eintracht Frankfurt,-12.65,-0.791,"Mietek, D4nKa, Sencux, Notiko, Farfetch",16,2,14,0.125,18.12,1.132
+Americas,LCS,2023,full year (per-game derived),Cloud9,143.47,2.432,"Fudge, Blaber, EMENES, Berserker, Zven",59,45,14,0.7627,125.03,2.119
+Americas,LCS,2023,full year (per-game derived),Team Liquid,116.22,2.004,"Summit, Pyosik, APA/Haeri, Yeon, CoreJJ",58,30,28,0.5172,103.2,1.779
+Americas,LCS,2023,full year (per-game derived),Golden Guardians,103.34,1.566,"Licorice, River, Gori, Stixxay, huhi",66,38,28,0.5758,92.61,1.403
+Americas,LCS,2023,full year (per-game derived),Evil Geniuses,63.51,1.155,"Revenge/Ssumday, Inspired/Armao, Jojopyun, UNF0RGIVEN, Eyla/Vulcan",55,29,26,0.5273,55.46,1.008
+Americas,LCS,2023,full year (per-game derived),FlyQuest,56.3,1.173,"Impact, Spica, VicLa, Prince, Winsome",48,25,23,0.5208,50.43,1.051
+Americas,LCS,2023,full year (per-game derived),NRG,46.56,0.728,"Dhokla, Contractz, Palafox, FBI, Ignar/Poome",64,32,32,0.5,44.71,0.699
+Americas,LCS,2023,full year (per-game derived),TSM,38.07,0.828,"Hauntzer, Bugi, Insanity/Maple, WildTurtle, Chime",46,20,26,0.4348,36.27,0.788
+Americas,LCS,2023,full year (per-game derived),100 Thieves,12.57,0.246,"Tenacity, Closer, Bjergsen/Quid, Doublelift, Busio",51,22,29,0.4314,17.56,0.344
+Americas,LCS,2023,full year (per-game derived),Dignitas,8.22,0.183,"Rich/Armut, Santorin, Jensen, Tomo, Diamond",45,14,31,0.3111,19.81,0.44
+Americas,LCS,2023,full year (per-game derived),Immortals,-35.5,-0.986,"Solo, Kenvi, Bolulu, Tactical, Fleshy/Treatz",36,9,27,0.25,-16.07,-0.446
+Americas,LCS,2024,full year (per-game derived),Cloud9,105.31,2.241,"Thanatos/Fudge, Blaber, Jojopyun, Berserker, Vulcan",47,26,21,0.5532,103.19,2.196
+Americas,LCS,2024,full year (per-game derived),Team Liquid,99.36,1.603,"Impact, UmTi, APA, Yeon, CoreJJ",62,42,20,0.6774,85.29,1.376
+Americas,LCS,2024,full year (per-game derived),FlyQuest,93.98,1.468,"Bwipo, Inspired, Quad, Massu, Busio",64,42,22,0.6562,85.27,1.332
+Americas,LCS,2024,full year (per-game derived),Dignitas,86.33,1.799,"Licorice, Spica, Jensen, Zven, Isles",48,20,28,0.4167,84.07,1.751
+Americas,LCS,2024,full year (per-game derived),100 Thieves,64.75,1.079,"Sniper, River, Quid, Tomo/Meech, Eyla",60,30,30,0.5,65.28,1.088
+Americas,LCS,2024,full year (per-game derived),NRG,43.7,0.993,"Dhokla, Contractz, Palafox, FBI, huhi",44,16,28,0.3636,55.6,1.264
+Americas,LCS,2024,full year (per-game derived),Immortals,8.72,0.301,"Castle, Armao, Mask, Tactical, Olleh",29,7,22,0.2414,29.46,1.016
+Americas,LCS,2024,full year (per-game derived),Shopify Rebellion,-25.65,-0.855,"FakeGod, Bugi, Insanity, Bvoy, Zeyzal",30,9,21,0.3,3.01,0.1
+Americas,LCS,2025,full year (per-game derived),Cloud9,98.53,1.67,"Thanatos, Blaber, Loki, Zven, Vulcan",59,39,20,0.661,91.58,1.552
+Americas,LCS,2025,full year (per-game derived),100 Thieves,90.88,1.782,"Sniper/Dhokla, River, Quid, FBI, Eyla",51,29,22,0.5686,78.66,1.542
+Americas,LCS,2025,full year (per-game derived),FlyQuest,69.31,1.284,"Bwipo, Inspired, Quad, Massu, Busio",54,44,10,0.8148,67.36,1.247
+Americas,LCS,2025,full year (per-game derived),LYON,57.24,1.735,"Licorice, Oddielan, Saint, Hena, Lyonz",33,11,22,0.3333,57.73,1.749
+Americas,LCS,2025,full year (per-game derived),Team Liquid,52.79,1.123,"Impact, Yuuji/UmTi, APA, Yeon, CoreJJ",47,22,25,0.4681,63.53,1.352
+Americas,LCS,2025,full year (per-game derived),Disguised,-3.88,-0.105,"Castle, eXyu, Abbedagge/DARKWINGS, ScaryJerry/Rahel, huhi",37,10,27,0.2703,17.76,0.48
+Americas,LCS,2025,full year (per-game derived),Shopify Rebellion,-18.21,-0.314,"Fudge, Contractz, Palafox, Bvoy, Ceos",58,24,34,0.4138,7.3,0.126
+Americas,LCS,2025,full year (per-game derived),Dignitas,-19.15,-0.491,"Srtty, Sheiden, Keine, Tomo, Isles",39,10,29,0.2564,2.78,0.071
+Americas,LCS,2026,full year (per-game derived),Team Liquid,115.41,5.018,"Morgan, Josedeodo, Quid, Yeon, CoreJJ",23,14,9,0.6087,105.54,4.589
+Americas,LCS,2026,full year (per-game derived),Cloud9,106.09,4.244,"Thanatos, Blaber, APA, Zven, Vulcan",25,19,6,0.76,98.35,3.934
+Americas,LCS,2026,full year (per-game derived),Sentinels,88.98,3.068,"Impact, HamBak, DARKWINGS, Rahel, huhi",29,13,16,0.4483,79.09,2.727
+Americas,LCS,2026,full year (per-game derived),LYON,76.98,2.566,"Dhokla, Inspired, Saint, Berserker, Isles",30,20,10,0.6667,70.0,2.333
+Americas,LCS,2026,full year (per-game derived),FlyQuest,69.72,3.169,"Gakgos, Gryffinn, Quad, Massu, Cryogen",22,9,13,0.4091,60.94,2.77
+Americas,LCS,2026,full year (per-game derived),Disguised,26.54,1.106,"Castle, KryRa, Callme, sajed, Lyonz",24,9,15,0.375,30.64,1.277
+Americas,LCS,2026,full year (per-game derived),Shopify Rebellion,-17.57,-1.464,"Fudge, Contractz, Zinie, Bvoy, Ceos",12,2,10,0.1667,9.11,0.759
+Americas,LCS,2026,full year (per-game derived),Dignitas,-28.24,-1.883,"Photon, eXyu, Palafox, FBI, Ignar",15,4,11,0.2667,6.14,0.409
+Americas,CBLOL,2023,full year (per-game derived),LOUD,108.82,1.876,"Robo, Croc, tinowns, Route, Ceos",58,43,15,0.7414,98.13,1.692
+Americas,CBLOL,2023,full year (per-game derived),LØS,97.44,2.03,"HiRit, Ranger, Lava, Netuno, zay",48,24,24,0.5,86.73,1.807
+Americas,CBLOL,2023,full year (per-game derived),Fluxo,93.0,2.114,"Tay, Disamis, Hauz, Brance, JoJo",44,23,21,0.5227,83.04,1.887
+Americas,CBLOL,2023,full year (per-game derived),INTZ,89.08,1.895,"Zzk, Yampi, NOsFerus, NinjaKiwi, Nia",47,22,25,0.4681,80.42,1.711
+Americas,CBLOL,2023,full year (per-game derived),FURIA,85.77,1.825,"Betão, Goot, Tutsz, Trigo, Ayu",47,23,24,0.4894,72.19,1.536
+Americas,CBLOL,2023,full year (per-game derived),paiN Gaming,82.41,1.249,"Wizer, CarioK, dyNquedo, Bvoy, Damage",66,40,26,0.6061,76.98,1.166
+Americas,CBLOL,2023,full year (per-game derived),RED Canids,71.47,1.254,"fNb, Aegis, Envy/Avenger, TitaN, frosty",57,33,24,0.5789,65.67,1.152
+Americas,CBLOL,2023,full year (per-game derived),Liberty,33.28,0.924,"Kiari, Accez, Pilot, Juliera, Cavalo",36,7,29,0.1944,38.63,1.073
+Americas,CBLOL,2023,full year (per-game derived),Vivo Keyd Stars,15.16,0.337,"Guigo, Grell, Grevthar, ST3PZ, Krastyel",45,19,26,0.4222,31.31,0.696
+Americas,CBLOL,2023,full year (per-game derived),KaBuM! Esports,-21.34,-0.593,"Lonely, SCARY, Krastyel/Yuri, RAV3N, RedBert",36,8,28,0.2222,2.58,0.072
+Americas,CBLOL,2024,full year (per-game derived),paiN Gaming,113.53,1.645,"Wizer, CarioK, dyNquedo, TitaN, Kuri",69,46,23,0.6667,99.22,1.438
+Americas,CBLOL,2024,full year (per-game derived),Vivo Keyd Stars,101.67,1.432,"Guigo, Disamis, Leleko, Smiley, ProDelta",71,45,26,0.6338,90.44,1.274
+Americas,CBLOL,2024,full year (per-game derived),LOUD,87.68,1.37,"Robo, Croc, tinowns, Route, RedBert",64,37,27,0.5781,83.87,1.31
+Americas,CBLOL,2024,full year (per-game derived),FURIA,75.4,1.423,"Zzk, Wiz, Tutsz, Ayu, JoJo",53,22,31,0.4151,75.23,1.419
+Americas,CBLOL,2024,full year (per-game derived),RED Canids,61.48,0.961,"fNb, Aegis, Grevthar, Brance, frosty",64,39,25,0.6094,59.77,0.934
+Americas,CBLOL,2024,full year (per-game derived),Los Grandes,58.81,1.337,"SuperCleber, Seize, Envy, Celo/brTT, sanghyeon",44,13,31,0.2955,62.47,1.42
+Americas,CBLOL,2024,full year (per-game derived),KaBuM! Esports,37.97,0.863,"Lonely, Malrang, Hauz, Netuno, Ceos",44,20,24,0.4545,49.97,1.136
+Americas,CBLOL,2024,full year (per-game derived),Fluxo,30.7,0.682,"Kiari, Shini/Sting, Fuuu, Trigo/Kojima, scamber",45,18,27,0.4,31.52,0.7
+Americas,CBLOL,2024,full year (per-game derived),Liberty,29.05,0.807,"Makes, Drakehero, Pilot, micaO, Cavalo",36,12,24,0.3333,28.5,0.792
+Americas,CBLOL,2024,full year (per-game derived),INTZ,7.56,0.21,"Tay/Yupps, Yampi, Aithusa/Dioge, NinjaKiwi, Damage",36,11,25,0.3056,27.41,0.761
+Americas,CBLOL,2025,full year (per-game derived),RED Canids,136.42,2.48,"fNb, Curse/Aegis, Kaze, Brance/Rabelo, frosty",55,29,26,0.5273,118.75,2.159
+Americas,CBLOL,2025,full year (per-game derived),LOUD,104.78,1.905,"Robo, Shini/Gryffinn, tinowns, Route, RedBert",55,30,25,0.5455,94.37,1.716
+Americas,CBLOL,2025,full year (per-game derived),paiN Gaming,97.23,1.706,"Wizer, CarioK, Roamer, TitaN, Kuri",57,33,24,0.5789,94.14,1.652
+Americas,CBLOL,2025,full year (per-game derived),Isurus,92.13,1.919,"Summit, Josedeodo, Mireu, Snaker, Ackerman",48,23,25,0.4792,92.2,1.921
+Americas,CBLOL,2025,full year (per-game derived),FURIA,76.46,1.416,"Guigo, Tatu, Tutsz, Ayu, JoJo",54,30,24,0.5556,85.3,1.58
+Americas,CBLOL,2025,full year (per-game derived),Leviatan,58.45,1.538,"Zothve, SCARY, cody, ceo, ProDelta",38,15,23,0.3947,71.05,1.87
+Americas,CBLOL,2025,full year (per-game derived),Vivo Keyd Stars,54.39,1.066,"Boal, Disamis, Kisee, Morttheus, Trymbi",51,30,21,0.5882,56.4,1.106
+Americas,CBLOL,2025,full year (per-game derived),Fluxo W7M,-21.13,-0.704,"Hidan, Ganks, Fuuu, Marvin, Guigs",30,4,26,0.1333,5.42,0.181
+Americas,CBLOL,2026,full year (per-game derived),FURIA,60.51,1.78,"Guigo, Tatu, Tutsz, Ayu, JoJo",34,21,13,0.6176,66.76,1.964
+Americas,CBLOL,2026,full year (per-game derived),RED Canids,44.33,1.43,"fNb, Curse, Kaze, Rabelo, frosty",31,21,10,0.6774,65.96,2.128
+Americas,CBLOL,2026,full year (per-game derived),LOUD,40.52,1.307,"xyno, YoungJae, Envy, Bull, RedBert",31,19,12,0.6129,41.03,1.324
+Americas,CBLOL,2026,full year (per-game derived),Leviatan,36.22,1.098,"Devost, Booki, Enga, ceo, TopLop",33,12,21,0.3636,32.95,0.998
+Americas,CBLOL,2026,full year (per-game derived),LØS,29.88,1.107,"Zest, Drakehero, Feisty, Duduhh, Ackerman",27,15,12,0.5556,28.32,1.049
+Americas,CBLOL,2026,full year (per-game derived),paiN Gaming,27.78,1.068,"Robo, CarioK, tinowns/Keine, Trigger, Kuri",26,6,20,0.2308,58.01,2.231
+Americas,CBLOL,2026,full year (per-game derived),Vivo Keyd Stars,24.47,0.874,"Boal/Wizer, Disamis, Mireu, Morttheus, Kaiwing",28,13,15,0.4643,68.74,2.455
+Americas,CBLOL,2026,full year (per-game derived),Alpha7 Esports,6.03,1.206,"Kiari, Drakehero, random, scuro, Telas",5,3,2,0.6,22.43,4.486
+Americas,CBLOL,2026,full year (per-game derived),Flamengo MDL,-6.03,-1.206,"Makes, Dizin, Envy, Trigo, Damage",5,2,3,0.4,5.29,1.058
+Americas,CBLOL,2026,full year (per-game derived),Fluxo W7M,-15.08,-0.754,"curty, Peach, cody/Hauz, BAO, Momochi/ProDelta",20,8,12,0.4,18.14,0.907
+Pacific,LCP,2025,full year (per-game derived),Team Secret Whales,122.72,1.704,"Hiro02, Hizto, Dire, Eddie, Taki",72,41,31,0.5694,115.07,1.598
+Pacific,LCP,2025,full year (per-game derived),CTBC Flying Oyster,116.81,1.498,"Driver/Rest, JunJia, HongQ, Doggo, Kaiwing",78,60,18,0.7692,108.87,1.396
+Pacific,LCP,2025,full year (per-game derived),MVK Esports,101.8,1.339,"Kratos, Gury, Kati, Shogun, SiuLoong",76,43,33,0.5658,97.57,1.284
+Pacific,LCP,2025,full year (per-game derived),PSG Talon,90.45,1.04,"Azhi, Karsa, FoFo, Betty, Woody",87,48,39,0.5517,87.8,1.009
+Pacific,LCP,2025,full year (per-game derived),GAM Esports,79.31,1.004,"Kiaya, Levi, Aress/Emo, Artemis, Elio",79,41,38,0.519,81.22,1.028
+Pacific,LCP,2025,full year (per-game derived),DetonatioN FocusMe,64.61,1.219,"RayFarky, Guwon, Aria, Kakkun, Harp",53,14,39,0.2642,66.58,1.256
+Pacific,LCP,2025,full year (per-game derived),Chiefs Esports Club,11.7,0.249,"BioPanther, Husha/Mir, JimieN, Violet/Leemas, Luon",47,9,38,0.1915,26.8,0.57
+Pacific,LCP,2025,full year (per-game derived),Fukuoka SoftBank HAWKS gaming,5.23,0.097,"Evi, Courage, FATE, Marble, Gaeng",54,17,37,0.3148,18.88,0.35
+Pacific,LCP,2026,full year (per-game derived),Team Secret Whales,107.48,3.071,"Pun, Hizto, Dire, Eddie, Bie",35,28,7,0.8,94.42,2.698
+Pacific,LCP,2026,full year (per-game derived),Deep Cross Gaming,68.01,1.546,"Flauren, POP9, HongSuo, Feng, ShiauC",44,24,20,0.5455,66.45,1.51
+Pacific,LCP,2026,full year (per-game derived),Fukuoka SoftBank HAWKS gaming,66.98,1.717,"Evi, Van, Aria, Marble, Vsta",39,20,19,0.5128,71.25,1.827
+Pacific,LCP,2026,full year (per-game derived),MVK Esports,59.66,2.21,"Kratos, Gury, Kati, Shogun, Elio",27,13,14,0.4815,93.58,3.466
+Pacific,LCP,2026,full year (per-game derived),GAM Esports,43.05,1.594,"Kiaya, Draktharr, Aress, Artemis, Taki",27,14,13,0.5185,63.33,2.346
+Pacific,LCP,2026,full year (per-game derived),CTBC Flying Oyster,34.87,1.202,"Rest, Shad0w, Pungyeon, Doggo, 2274",29,12,17,0.4138,55.36,1.909
+Pacific,LCP,2026,full year (per-game derived),Ground Zero Gaming,29.02,0.744,"1Jiang, Husha, JimieN, Shunn, Orca",39,18,21,0.4615,32.6,0.836
+Pacific,LCP,2026,full year (per-game derived),DetonatioN FocusMe,-97.65,-4.439,"Momo, Citrus, Keine, Kakkun, Gaeng",22,2,20,0.0909,-30.2,-1.373

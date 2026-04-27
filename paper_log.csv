@@ -1,0 +1,7 @@
+bet_id,prediction_date,match_date,team1,team2,league,bo,model_p_team1,bet_time_iso,bet_t1_cents,bet_t2_cents,side_bet,stake,stake_units,decimal_odds_taken,close_iso,close_t1_cents,close_t2_cents,actual_winner,series_score,payout,profit,profit_units,clv_cents,clv_pct
+1,2026-04-26,,LYON,Disguised,LCS,3,0.67,2026-04-26T16:23:43,83,18,team2,40.0,4.0,5.5556,2026-04-26T18:03:15,80,21,LYON,2-0,0.0,-40.0,-4.0,3,0.1667
+2,2026-04-26,,Karmine Corp,Fnatic,,3,0.79,2026-04-26T16:28:36,73,28,team1,32.0,3.2,1.3699,2026-04-26T17:20:20,73,28,Karmine Corp,2-1,43.84,11.84,1.184,0,0.0
+3,2026-04-26,,HANJIN BRION Challengers,Hanwha Life Esports Challengers,LCKC,3,0.34,2026-04-26T16:45:05,33,69,team1,5.0,0.5,3.0303,,,,,,,,,,
+4,2026-04-26,,DN SOOPers Challengers,Gen.G Global Academy,LCKC,3,0.78,2026-04-26T16:53:25,77,24,team1,14.0,1.4,1.2987,,,,,,,,,,
+5,2026-04-26,,Nongshim RedForce,T1,LCK,3,28.2,2026-04-26T18:07:17,25,77,team1,20.0,2.0,4.0,,,,,,,,,,
+6,2026-04-26,,KT Rolster,Hanwha Life Esports,LCK,3,29.7,2026-04-26T18:09:23,51,51,team2,50.0,5.0,1.9608,,,,,,,,,,

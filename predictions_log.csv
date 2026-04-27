@@ -1,0 +1,21 @@
+date,team1,team2,bo_length,predicted_p_team1,actual_winner,series_score
+2025-08-16,Cloud9,Shopify Rebellion,5,0.7031,Shopify Rebellion,2-3
+2025-09-07,FlyQuest,100 Thieves,5,0.5311,FlyQuest,3-1
+2025-02-09,Team Liquid,Shopify Rebellion,3,0.7214,Team Liquid,2-0
+2025-05-17,LYON,Dignitas,3,0.6557,Dignitas,1-2
+2025-06-07,FlyQuest,Cloud9,5,0.5124,FlyQuest,3-2
+2025-05-04,100 Thieves,Dignitas,3,0.6541,100 Thieves,2-0
+2025-07-27,Shopify Rebellion,Dignitas,3,0.491,Shopify Rebellion,2-0
+2025-08-27,T1,Hanwha Life Esports,3,0.5147,T1,2-1
+2025-08-21,KT Rolster,Hanwha Life Esports,3,0.3895,Hanwha Life Esports,1-2
+2025-06-13,Gen.G,Hanwha Life Esports,5,0.5798,Gen.G,3-2
+2025-06-07,KT Rolster,Dplus Kia,5,0.4989,KT Rolster,3-0
+2025-04-23,Nongshim RedForce,BNK FEARX,3,0.5702,Nongshim RedForce,2-0
+2024-08-24,MAD Lions KOI,Fnatic,5,0.3871,Fnatic,2-3
+2024-03-30,Team Vitality,SK Gaming,3,0.5377,Team Vitality,2-1
+2024-04-13,Team BDS,Fnatic,5,0.3944,Fnatic,2-3
+2024-04-06,Team Vitality,MAD Lions KOI,3,0.5392,Team Vitality,2-0
+2024-04-14,G2 Esports,Fnatic,5,0.5914,G2 Esports,3-1
+,,,,,,
+2024-06-22,G2 Esports,Karmine Corp,1,0.7463,G2 Esports,1-0
+2024-01-29,GIANTX,Rogue,1,0.4912,GIANTX,1-0

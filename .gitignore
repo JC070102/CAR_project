@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project-specific: per-game data is too large to track (regenerable from OE via filter_per_game.py)
+per_game/
+
+# All backup files (audit-trail kept locally only)
+*.bak.csv
+*.gp12.bak.csv
+*.pre_eu.bak.csv
+
+# Old/superseded validation files (audit-trail kept locally)
+validation_results.no_components.csv
+validation_results.old_code.csv
+validation_results.train.csv
+validation_results.2026_holdout.bak.csv
+validation_results.2024_2025.csv
+
+# Plan files (Claude Code internal)
+.claude/
+
+# Scratch/diagnostic scripts (filename prefix _ for these)
+_*.py
